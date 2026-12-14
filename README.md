@@ -1,6 +1,6 @@
 # E-commerce Recommendation System
 
-**Project Status:** Planned
+**Project Status:** In Development
 
 ## Project Overview
 
@@ -192,7 +192,7 @@ The target API p95 latency is below 100 milliseconds. Actual performance will be
 
 ## Implementation Status
 
-Project implementation is planned.
+Project status : In Development.
 
 Source code, pipeline configurations, architecture diagrams, evaluation reports and deployment documentation will be added progressively.
 
