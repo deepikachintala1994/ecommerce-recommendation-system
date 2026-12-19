@@ -1,0 +1,15 @@
+dataset:
+  category: Video_Games
+  raw_dir: data/raw
+  min_positive_rating: 4
+kafka:
+  events_topic: user-events
+  partitions: 3
+storage:
+  data_bucket: recsys-lake
+  mlflow_bucket: mlflow
+mlflow:
+  experiment: ecommerce-recsys
+serving:
+  top_k: 10
+  candidates: 200
